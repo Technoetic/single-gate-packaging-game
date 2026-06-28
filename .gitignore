@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.lighthouseci/
+.claude/
+step_archive/
+.mcp.json
+CLAUDE.md
+AGENTS.md
+*.log

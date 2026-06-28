@@ -1,0 +1,32 @@
+:root {
+  --font-ui:
+    "Segoe UI", "Noto Sans KR", "Apple SD Gothic Neo", system-ui, sans-serif;
+  --color-paper: #f7f5ec;
+  --color-panel: #ffffff;
+  --color-panel-strong: #eef7ef;
+  --color-ink: #1d261f;
+  --color-muted: #5d6b61;
+  --color-line: #d8dfd2;
+  --color-line-strong: #93a18f;
+  --color-accent: #1c7c64;
+  --color-accent-strong: #115844;
+  --color-flow: #0a9ca6;
+  --color-flow-soft: #dff5f3;
+  --color-gold: #d59a18;
+  --color-gold-soft: #fff2c6;
+  --color-coral: #c9573d;
+  --color-coral-soft: #ffe2da;
+  --color-shadow: #16201624;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 16px;
+  --space-4: 24px;
+  --space-5: 32px;
+  --radius-1: 4px;
+  --radius-2: 8px;
+  --border-1: 1px solid var(--color-line);
+  --shadow-1: 0 12px 28px var(--color-shadow);
+  --speed-fast: 160ms;
+  --speed-med: 280ms;
+  --speed-slow: 760ms;
+}

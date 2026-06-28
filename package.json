@@ -1,0 +1,25 @@
+{
+  "name": "single-gate-game-tutorial",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build --target es2022",
+    "preview": "vite preview --host 127.0.0.1",
+    "serve:dist": "node scripts/serve-dist.mjs",
+    "test": "vitest run",
+    "lint": "biome check index.html package.json vite.config.js scripts tools src tests && stylelint \"src/**/*.css\"",
+    "format": "biome format --write index.html package.json vite.config.js scripts tools src tests"
+  },
+  "dependencies": {
+    "lucide": "0.468.0"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.5.0",
+    "@playwright/test": "1.61.0",
+    "stylelint": "16.26.1",
+    "vite": "7.3.6",
+    "vitest": "4.1.9"
+  }
+}
