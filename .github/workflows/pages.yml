@@ -31,8 +31,8 @@ jobs:
       - name: Install
         run: npm install
 
-      - name: Repair Rollup Native Package
-        run: npm install @rollup/rollup-linux-x64-gnu@4.62.2 --no-save
+      - name: Repair Native Packages
+        run: npm install @biomejs/cli-linux-x64@2.5.0 @esbuild/linux-x64@0.28.1 @rollup/rollup-linux-x64-gnu@4.62.2 --no-save
 
       - name: Test
         run: npm run test
