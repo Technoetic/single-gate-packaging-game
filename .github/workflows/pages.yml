@@ -31,6 +31,9 @@ jobs:
       - name: Install
         run: npm install
 
+      - name: Repair Rollup Native Package
+        run: npm install @rollup/rollup-linux-x64-gnu@4.62.2 --no-save
+
       - name: Test
         run: npm run test
 
